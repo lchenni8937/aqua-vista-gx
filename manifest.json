@@ -4,32 +4,69 @@
     "version": "1.0",
     "manifest_version": 3,
     "icons": {
-        "512": "icon.png"
+        "512": "Glossy turquoise water droplet icon.png"
     },
     "mod": {
         "schema_version": 1,
         "payload": {
             "theme": {
                 "light": {
-                    "gx_accent": { "h": 190, "s": 85, "l": 35 },
-                    "gx_secondary_base": { "h": 200, "s": 45, "l": 20 }
+                    "gx_accent": {
+                        "h": 190,
+                        "s": 85,
+                        "l": 35
+                    },
+                    "gx_secondary_base": {
+                        "h": 200,
+                        "s": 45,
+                        "l": 20
+                    }
                 },
                 "dark": {
-                    "gx_accent": { "h": 182, "s": 85, "l": 65 },
-                    "gx_secondary_base": { "h": 210, "s": 52, "l": 14 }
+                    "gx_accent": {
+                        "h": 182,
+                        "s": 85,
+                        "l": 65
+                    },
+                    "gx_secondary_base": {
+                        "h": 210,
+                        "s": 52,
+                        "l": 14
+                    }
                 }
             },
             "wallpaper": {
                 "light": {
-                    "image": "wallpaper.jpg",
+                    "image": "Luminous Aqua Eco-City Promenade.png",
                     "text_color": "#FFFFFF",
                     "text_shadow": "#143D55"
                 },
                 "dark": {
-                    "image": "wallpaper.jpg",
+                    "image": "Luminous Aqua Eco-City Promenade.png",
                     "text_color": "#FFFFFF",
                     "text_shadow": "#143D55"
                 }
+            },
+            "browser_sounds": {
+                "TAB_INSERT": [
+                    "sound/tab-open.mp3"
+                ],
+                "TAB_CLOSE": [
+                    "sound/tab-close.mp3"
+                ],
+                "CLICK": [
+                    "sound/click.mp3"
+                ]
+            },
+            "keyboard_sounds": {
+                "TYPING_LETTER": [
+                    "keyboard/pop-1.wav",
+                    "keyboard/pop-2.wav",
+                    "keyboard/pop-3.wav"
+                ],
+                "TYPING_SPACE": [
+                    "keyboard/space.wav"
+                ]
             }
         }
     }
