@@ -1,7 +1,7 @@
 {
     "name": "Aqua Vista",
     "description": "A Frutiger Aero theme with aqua accents and a glossy landscape.",
-    "version": "1.3",
+    "version": "1.2",
     "manifest_version": 3,
     "icons": {
         "512": "icon.png"
