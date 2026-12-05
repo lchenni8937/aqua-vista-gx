@@ -1,73 +1,100 @@
 {
     "name": "Aqua Vista",
     "description": "A Frutiger Aero theme with aqua accents and a glossy landscape.",
-    "version": "1.1",
+    "version": "1.2",
     "manifest_version": 3,
     "icons": {
         "512": "icon.png"
     },
     "mod": {
-        "schema_version": 1,
+        "schema_version": 2,
         "payload": {
-            "theme": {
-                "light": {
-                    "gx_accent": {
-                        "h": 187,
-                        "s": 79,
-                        "l": 49
+            "theme": [
+                {
+                    "id": "theme_01",
+                    "name": "Aqua Vista",
+                    "light": {
+                        "gx_accent": {
+                            "h": 187,
+                            "s": 79,
+                            "l": 49
+                        },
+                        "gx_secondary_base": {
+                            "h": 194,
+                            "s": 70,
+                            "l": 93
+                        }
                     },
-                    "gx_secondary_base": {
-                        "h": 194,
-                        "s": 70,
-                        "l": 93
-                    }
-                },
-                "dark": {
-                    "gx_accent": {
-                        "h": 181,
-                        "s": 87,
-                        "l": 76
-                    },
-                    "gx_secondary_base": {
-                        "h": 201,
-                        "s": 44,
-                        "l": 32
+                    "dark": {
+                        "gx_accent": {
+                            "h": 181,
+                            "s": 87,
+                            "l": 76
+                        },
+                        "gx_secondary_base": {
+                            "h": 201,
+                            "s": 44,
+                            "l": 32
+                        }
                     }
                 }
-            },
-            "wallpaper": {
-                "light": {
-                    "image": "wallpaper.png",
-                    "text_color": "#FFFFFF",
-                    "text_shadow": "#143D55"
-                },
-                "dark": {
-                    "image": "wallpaper.png",
-                    "text_color": "#FFFFFF",
-                    "text_shadow": "#143D55"
+            ],
+            "wallpaper": [
+                {
+                    "id": "wallpaper_01",
+                    "name": "Waterfront City",
+                    "light": {
+                        "image": "wallpaper.png",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#143D55"
+                    },
+                    "dark": {
+                        "image": "wallpaper.png",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#143D55"
+                    }
                 }
-            },
-            "browser_sounds": {
-                "TAB_INSERT": [
-                    "sound/tab-open.mp3"
-                ],
-                "TAB_CLOSE": [
-                    "sound/tab-close.mp3"
-                ],
-                "CLICK": [
-                    "sound/click.mp3"
-                ]
-            },
-            "keyboard_sounds": {
-                "TYPING_LETTER": [
-                    "keyboard/pop-1.wav",
-                    "keyboard/pop-2.wav",
-                    "keyboard/pop-3.wav"
-                ],
-                "TYPING_SPACE": [
-                    "keyboard/space.wav"
-                ]
-            }
+            ],
+            "browser_sounds": [
+                {
+                    "id": "browser_sounds_01",
+                    "name": "Water Drops",
+                    "sounds": {
+                        "TAB_INSERT": [
+                            "sound/tab-open.mp3"
+                        ],
+                        "TAB_CLOSE": [
+                            "sound/tab-close.mp3"
+                        ],
+                        "CLICK": [
+                            "sound/click.mp3"
+                        ]
+                    }
+                }
+            ],
+            "keyboard_sounds": [
+                {
+                    "id": "keyboard_sounds_01",
+                    "name": "Bubble Pops",
+                    "sounds": {
+                        "TYPING_LETTER": [
+                            "keyboard/pop-1.wav",
+                            "keyboard/pop-2.wav",
+                            "keyboard/pop-3.wav"
+                        ],
+                        "TYPING_SPACE": [
+                            "keyboard/space.wav"
+                        ]
+                    }
+                }
+            ],
+            "app_icon": [
+                {
+                    "id": "app_icon_01",
+                    "name": "Aqua Vista Droplet",
+                    "path": "icon.png"
+                }
+            ]
         }
     },
     "developer": {
