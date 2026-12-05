@@ -1,0 +1,36 @@
+{
+    "name": "Aqua Vista",
+    "description": "A Frutiger Aero theme with aqua accents and a glossy landscape.",
+    "version": "1.0",
+    "manifest_version": 3,
+    "icons": {
+        "512": "icon.png"
+    },
+    "mod": {
+        "schema_version": 1,
+        "payload": {
+            "theme": {
+                "light": {
+                    "gx_accent": { "h": 190, "s": 85, "l": 35 },
+                    "gx_secondary_base": { "h": 200, "s": 45, "l": 20 }
+                },
+                "dark": {
+                    "gx_accent": { "h": 182, "s": 85, "l": 65 },
+                    "gx_secondary_base": { "h": 210, "s": 52, "l": 14 }
+                }
+            },
+            "wallpaper": {
+                "light": {
+                    "image": "wallpaper.jpg",
+                    "text_color": "#FFFFFF",
+                    "text_shadow": "#143D55"
+                },
+                "dark": {
+                    "image": "wallpaper.jpg",
+                    "text_color": "#FFFFFF",
+                    "text_shadow": "#143D55"
+                }
+            }
+        }
+    }
+}
