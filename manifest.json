@@ -4,7 +4,7 @@
     "version": "1.0",
     "manifest_version": 3,
     "icons": {
-        "512": "Glossy turquoise water droplet icon.png"
+        "512": "icon.png"
     },
     "mod": {
         "schema_version": 1,
@@ -37,12 +37,12 @@
             },
             "wallpaper": {
                 "light": {
-                    "image": "Luminous Aqua Eco-City Promenade.png",
+                    "image": "wallpaper.png",
                     "text_color": "#FFFFFF",
                     "text_shadow": "#143D55"
                 },
                 "dark": {
-                    "image": "Luminous Aqua Eco-City Promenade.png",
+                    "image": "wallpaper.png",
                     "text_color": "#FFFFFF",
                     "text_shadow": "#143D55"
                 }
@@ -69,5 +69,8 @@
                 ]
             }
         }
+    },
+    "developer": {
+        "name": "lchenni8937"
     }
 }
